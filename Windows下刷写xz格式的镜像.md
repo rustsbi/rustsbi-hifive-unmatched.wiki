@@ -59,3 +59,5 @@ dd if=<文件名>.wic of=\\?\Device\Harddisk???\Partition??? --progress bs=512k
 `--progress`会提示已经写进去的字节数量。`bs=512k`表示同时写入或写出的块大小，在这次刷写任务中，设置为512k能增加读写速度。
 
 等到命令执行完毕，SD卡就刷写好了，这时就能插入unmatched开发板中使用了。
+
+有时候命令会提示“Error reading file: 87 参数错误。”，但是此时烧写已经成功完成，不需要处理这个错误。
