@@ -3,5 +3,5 @@
 //todo
 
 ```
-mkimage -f sd-image.dts ./target/out.img
+mkimage -f sd-image.its ./target/out.img
 ```
