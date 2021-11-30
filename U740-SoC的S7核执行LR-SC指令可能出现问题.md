@@ -22,6 +22,7 @@ S7小核上没有DCACHE，所以不存在LR/SC指令。另外，AMO系列指令�
 ## 解决方案
 
 方案1：修改spin::Mutex的实现，使其使用规范推荐的（RISC-V非特权指令规范，图9.2）互斥操作实现。
+
 方案2（绕过问题）：不使用S7核做spin::Mutex锁操作，用U74核做锁操作。
 
-（感谢TUNA技术群的 @dramforever 和 @Sequencer ）
+（感谢TUNA技术群的@dramforever和@Sequencer）
