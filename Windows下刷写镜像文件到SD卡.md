@@ -62,4 +62,4 @@ dd if=<文件名>.wic of=\\?\Device\Harddisk???\Partition??? --progress bs=512k
 
 等到命令执行完毕，SD卡就刷写好了，这时就能插入unmatched开发板中使用了。
 
-有时候命令会提示“Error reading file: 87 参数错误。”，但是此时烧写已经成功完成，不需要处理这个错误。
+有时候命令会提示“Error reading file: 87 参数错误。”，但是此时烧写已经成功完成，不需要处理这个错误。如果命令提示“Error native opening file: 0 操作成功完成。”，事实上它发生了错误，说明命令找不到待写入的设备。
