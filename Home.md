@@ -69,6 +69,7 @@ Trying to boot from MMC1
 # 进一步阅读
 
 - [不同平台的SD卡烧录教程](https://github.com/rustsbi/rustsbi-hifive-unmatched/wiki/%E4%B8%8D%E5%90%8C%E5%B9%B3%E5%8F%B0%E4%B8%8B%E7%83%A7%E5%86%99SD%E5%8D%A1%E9%95%9C%E5%83%8F%E7%9A%84%E6%96%B9%E6%B3%95)，如果您选择在Windows下开发，这篇文章或许会有帮助。
+- [U740 SoC的S7核使用LR SC指令时可能出现的问题](https://github.com/rustsbi/rustsbi-hifive-unmatched/wiki/U740-SoC%E7%9A%84S7%E6%A0%B8%E4%BD%BF%E7%94%A8LR-SC%E6%8C%87%E4%BB%A4%E6%97%B6%E5%8F%AF%E8%83%BD%E5%87%BA%E7%8E%B0%E7%9A%84%E9%97%AE%E9%A2%98)记录了在Unmatched平台上管理核执行原子指令时可能出现的情况，如果您在为操作系统或RustSBI编写同步机构，这篇笔记或许会有帮助。
 
 # 源码清单
 
