@@ -4,7 +4,7 @@ RustSBI HiFive Unmatched项目旨在为科研、竞赛用途，制造一个HiFiv
 
 # 快速入门
 
-想要体验RustSBI HiFive Unmatched，准备一台HiFive Unmatched主板、一张已经按要求分区的SD卡。
+想要体验RustSBI HiFive Unmatched，准备一台HiFive Unmatched主板、一张已经按要求分区的SD卡。准备一条USB Micro B接口的线缆，把主板背面的“Console”接口连接到调试用的上位机；使用串口控制台程序连接到HiFive Unmatched主板，默认波特率为115200，配置为8N1（8个数据比特，无奇偶校验，1个停止位）。注意，即使主板尚未启动，也应能成功连接串口，否则您可能需要检查连线、驱动或者上位机软件设置。
 
 复制这个项目的源码：
 
@@ -27,7 +27,7 @@ dd if=target/sd-card-partition-2.img of=/dev/sd??
 
 其中`/dev/sd??`是SD卡第二分区镜像的文件位置。在不同的主机平台下，您可能需要参照对应平台的烧录教程。
 
-把SD卡插到HiFive Unmatched主板上，按压启动按钮，启动主板。您可以看到以下的信息：
+把SD卡插到HiFive Unmatched主板上，按压启动按钮，启动主板。您可以从调试主机的串口输出看到以下的信息：
 
 <details>
 
