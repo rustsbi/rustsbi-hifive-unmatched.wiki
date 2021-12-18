@@ -66,6 +66,10 @@ Trying to boot from MMC1
 
 在测试完毕后，长按主板上的启动按钮，可以关闭RustSBI程序。
 
+# 进一步阅读
+
+- [不同平台的SD卡烧录教程](https://github.com/rustsbi/rustsbi-hifive-unmatched/wiki/%E4%B8%8D%E5%90%8C%E5%B9%B3%E5%8F%B0%E4%B8%8B%E7%83%A7%E5%86%99SD%E5%8D%A1%E9%95%9C%E5%83%8F%E7%9A%84%E6%96%B9%E6%B3%95)，如果您选择在Windows下开发，这篇文章或许会有帮助。
+
 # 源码清单
 
 项目源码分为以下需要注意的文件夹：
