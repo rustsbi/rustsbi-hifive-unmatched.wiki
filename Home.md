@@ -21,9 +21,10 @@ cd rustsbi-hifive-unmatched
 cargo image
 ```
 
-烧写到SD卡。（危险！此步骤可能覆盖有用的数据，必须先备份数据再继续）先把SD卡插到主机上，运行以下的命令：
+烧写到SD卡。先把SD卡插到主机上，运行以下的命令：
 
 ```
+# 危险！此步骤可能覆盖有用的数据，必须先备份数据再继续
 dd if=target/sd-card-partition-2.img of=/dev/sd??
 ```
 
