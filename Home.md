@@ -19,7 +19,7 @@ cd rustsbi-hifive-unmatched
 cargo image
 ```
 
-烧写到SD卡。（危险！此步骤可能覆盖有用的数据，必须先备份数据再继续）
+烧写到SD卡。（危险！此步骤可能覆盖有用的数据，必须先备份数据再继续）先把SD卡插到主机上，运行以下的命令：
 
 ```
 dd if=target/sd-card-partition-2.img of=/dev/sd??
@@ -27,7 +27,7 @@ dd if=target/sd-card-partition-2.img of=/dev/sd??
 
 其中`/dev/sd??`是SD卡第二分区镜像的文件位置。在不同的主机平台下，您可能需要参照对应平台的烧录教程。
 
-启动主机。您可以看到以下的信息：
+把SD卡插到HiFive Unmatched主板上，按压启动按钮，启动主板。您可以看到以下的信息：
 
 <details>
 
@@ -60,6 +60,8 @@ Trying to boot from MMC1
 </details>
 
 您会发现，从第0个管理核，到第1-4个应用核，都成功进入了RustSBI程序，这就说明RustSBI运行成功了。
+
+在测试完毕后，长按主板上的启动按钮，可以关闭RustSBI程序。
 
 # 源码清单
 
