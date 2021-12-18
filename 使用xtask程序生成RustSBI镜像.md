@@ -19,3 +19,13 @@ cargo image
 这个指令将尝试识别系统上安装的mkimage工具，先使用cargo编译RustSBI软件本身，然后调用mkimage来打包成可用的img格式分区镜像。
 
 运行成功后，分区镜像将被保存到文件`target/sd-card-partition-2.img`。接下来，您可能需要参阅SD卡烧录的教程，将这个镜像烧录到Unmatched分区SD卡的第二个分区。
+
+## Release模式
+
+如果您需要性能优化后的编译代码，使用release参数即可。使用以下的指令：
+
+```
+cargo image --release
+```
+
+会被保存到相同的文件位置。注意，此时生成的镜像虽然经过体积优化，但elf文件中仍然包含调试符号，可以进行一定程序的错误排查。这些调试符号最终不会进入img镜像文件中。
