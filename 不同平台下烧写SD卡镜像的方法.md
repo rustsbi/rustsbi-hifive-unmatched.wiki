@@ -20,7 +20,7 @@
 
 # 在Windows下操作SD卡分区
 
-本节内容将描述如何使用Windows磁盘管理器和dd-windows工具操作SD卡分区。
+本章内容将描述如何使用Windows磁盘管理器和dd-windows工具操作SD卡分区。
 
 ## 安装dd-windows
 
