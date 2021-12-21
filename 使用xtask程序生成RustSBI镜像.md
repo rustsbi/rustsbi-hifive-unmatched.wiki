@@ -1,6 +1,8 @@
 本篇文章提供了在xtask可用时，使用cargo命令编译RustSBI镜像的方法。
 
-在开始之前，注意您的开发系统必须已经安装mkimage工具。xtask使用这个工具，帮助生成U-Boot SPL可以识别的镜像格式。
+# 准备mkimage工具
+
+在开始之前，您的开发系统需要安装mkimage工具。xtask使用这个工具，帮助生成U-Boot SPL可以识别的镜像格式。
 
 如果您使用Linux系统，应当安装`u-boot-tools`。在使用apt的系统下可以使用以下的指令。
 
@@ -8,7 +10,7 @@
 apt install u-boot-tools
 ```
 
-如果您使用Windows系统，确实找不到能用于Windows系统的mkimage工具。不过，您可以选择将mkimage工具安装在wsl中，`cargo image`命令可以识别wsl中安装的mkimage工具，即使它没有通过环境变量导出到当前的Windows系统。打开您使用的wsl系统，安装mkimage工具就可以准备打包了。
+如果您使用Windows系统，确实找不到能用于Windows系统的mkimage工具。不过，您可以选择将mkimage工具安装在wsl中，`cargo image`命令可以识别wsl中安装的mkimage工具，即使它没有通过环境变量导出到当前的Windows系统。打开您使用的wsl系统，安装mkimage工具；然后，退出wsl并切换回Windows系统。这样准备好之后就可以开始打包了。
 
 安装完毕mkimage工具后，返回到RustSBI项目根目录。使用以下的指令：
 
